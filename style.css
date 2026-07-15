@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+    font-family: "Poppins", sans-serif;
+}
+
+/* MAIN HERO SECTION */
+
+main{
+
+    background-image: url("assets/back.jpg");
+
+    height: 80vh;
+
+    width: 100%;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-size: cover;
+
+    position: relative;
+}
+
+/* BLACK OVERLAY */
+
+.back{
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.7);
+}
+
+/* NAVBAR */
+
+nav{
+
+    width: 80%;
+
+    margin: auto;
+
+    height: 80px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    position: relative;
+
+    z-index: 1;
+}
+
+/* LOGO */
+
+.logo{
+    width: 140px;
+    
+}
+.logo:hover{
+    animation: logoani 1s  ;
+    background-color: black;
+}
+.but:hover{
+    animation: logoani 1s  ;
+    background-color: black;
+}
+
+/* BUTTONS */
+
+.but{
+
+    padding: 8px 16px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+/* RED BUTTON */
+
+.red{
+
+    background-color: red;
+
+    color: white;
+}
+
+/* HERO CONTENT */
+
+.hero{
+
+    height: calc(80vh - 80px);
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    gap: 20px;
+
+    color: white;
+
+    position: relative;
+
+    z-index: 1;
+
+    padding: 20px;
+}
+
+/* MAIN HEADINGS */
+
+.heading{
+
+    font-size: 64px;
+
+    font-weight: 900;
+
+    line-height: 70px;
+}
+
+/* SUBTEXT */
+
+.hero span:nth-child(3),
+.hero span:nth-child(4){
+
+    font-size: 20px;
+
+    font-weight: 400;
+}
+
+/* EMAIL SECTION */
+
+.email-box{
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 10px;
+
+    flex-wrap: wrap;
+}
+
+/* INPUT BOX */
+
+.search{
+
+    height: 50px;
+
+    padding: 10px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+
+    width: 100%;
+
+    max-width: 400px;
+
+    min-width: 250px;
+
+    flex: 1;
+}
+
+/* GREY LINE */
+
+.line{
+
+    height: 8px;
+
+    background-color: rgb(65,65,65);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px){
+
+    nav{
+        width: 90%;
+    }
+
+    .heading{
+
+        font-size: 40px;
+
+        line-height: 45px;
+    }
+
+    .hero span:nth-child(3),
+    .hero span:nth-child(4){
+
+        font-size: 16px;
+    }
+
+    .search{
+
+        min-width: 200px;
+    }
+
+    .but{
+
+        font-size: 14px;
+    }
+}
+.first{
+    display: flex;
+    justify-content: center;
+    color: white;
+    align-items: center;
+
+}
+
+
+.secimg{
+    position: relative;
+}
+
+.secimg img{
+    width: 30vw;
+
+}
+
+.vid{
+    position: absolute;
+
+    top: 20%;
+
+    left: 13%;
+
+    width: 74%;
+}
+.item1{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 10px;
+    font-family: poppins;
+    font-weight: 900;
+    font-size: 24px;
+    border: 2px solid white;
+    border-radius: 20px;
+}
+@keyframes logoani
+{
+    from{}
+    to{
+        transform: scale(1.4);
+    }
+}
+.vid:hover{
+    animation: logoani 1s  ;
+    background-color: black;
+}
